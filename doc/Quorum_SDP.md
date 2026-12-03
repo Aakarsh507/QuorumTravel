@@ -718,7 +718,7 @@ The 16-week schedule runs from January 11 through May 1. It includes regression 
 
 ## 10. GenAI Statement
 
-We used generative AI to help shorten the software requirements and update the deliverable mappings. We got our standards and sources from ChatGPT. The team reviewed the requirements, test methods, and project scope and will verify them before submission.
+We used generative AI to help fix and shorten the software requirements and update the deliverable mappings. We got our standards and sources from ChatGPT. We reviewed and edited the requirements, test methods, and project scope for our final document.
 
 ## 11. Individual Contributions
 
